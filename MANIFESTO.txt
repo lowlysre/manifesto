@@ -2,7 +2,7 @@
 THE LOWLY MANIFESTO
 A software engineering manifesto
 
-Version 0.2.1
+Version 0.2.2
 ========================================================================
 
 
@@ -120,6 +120,8 @@ INFLUENCES
 
 LICENSE
 =======
+
+https://github.com/lowlysre/manifesto
 
 Copyright (c) 2026 John McCall. Licensed under CC BY 4.0: share it and
 adapt it, with credit.
